@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AeroSense - A Project on Air Pollution</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Inter Font -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    body {
+      font-family: "Inter", sans-serif;
+    }
+    .fade-in-up {
+      animation: fadeInUp 1s ease-out forwards;
+      opacity: 0;
+    }
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-white text-gray-800">
+  <!-- Navigation -->
+  <nav class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <!-- Logo -->
+        <div class="flex-shrink-0 flex items-center">
+          <span class="text-2xl font-bold text-indigo-600">AeroSense</span>
+        </div>
+
+        <!-- Desktop Links -->
+        <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+          <a
+            href="#"
+            class="inline-flex items-center px-1 pt-1 border-b-2 border-indigo-500 text-sm font-medium text-gray-900"
+          >
+            Home
+          </a>
+          <a
+            href="https://aqi-monitor-5s9q-o42ljugpk-devanshu3032s-projects.vercel.app"
+            target="_blank"
+            class="inline-flex items-center px-1 pt-1 border-b-2 border-transparent text-sm font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700"
+          >
+            Live AQI Tracker
+          </a>
+        </div>
+
+        <!-- Mobile Button -->
+        <div class="sm:hidden">
+          <a
+            href="https://aqi-monitor-5s9q-o42ljugpk-devanshu3032s-projects.vercel.app"
+            target="_blank"
+            class="px-4 py-2 rounded-md text-sm font-medium text-indigo-600 bg-indigo-100 hover:bg-indigo-200"
+          >
+            View Tracker
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <main>
+    <div class="relative bg-gray-50 overflow-hidden">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div class="text-center">
+          <h1
+            class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 tracking-tight fade-in-up"
+          >
+            Understanding the Air We Breathe
+          </h1>
+          <p
+            class="mt-4 sm:mt-6 max-w-2xl mx-auto text-lg sm:text-xl text-gray-600 fade-in-up"
+            style="animation-delay: 0.2s;"
+          >
+            This website is part of a CSP project dedicated to raising awareness
+            about air pollution. Our goal is to make complex air quality data
+            easy to understand for everyone.
+          </p>
+
+          <!-- ✅ Updated Button Link -->
+          <div
+            class="mt-8 sm:mt-10 flex justify-center fade-in-up"
+            style="animation-delay: 0.4s;"
+          >
+            <a
+              href="https://aqi-monitor-5s9q-o42ljugpk-devanshu3032s-projects.vercel.app"
+              target="_blank"
+              class="inline-block bg-indigo-600 text-white font-semibold py-3 px-8 rounded-lg text-lg shadow-lg hover:bg-indigo-700 transition duration-300 transform hover:-translate-y-0.5"
+            >
+              Check Live AQI Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- "What is AQI?" Section -->
+    <section class="py-16 sm:py-24 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center">
+          <h2 class="text-3xl font-bold text-gray-900">What is the AQI?</h2>
+          <p class="mt-4 max-w-3xl mx-auto text-lg text-gray-600">
+            The Air Quality Index (AQI) is a scale used to report the level of
+            air pollution and its potential health effects. Think of it as a
+            "thermometer" for air quality.
+          </p>
+        </div>
+        <!-- AQI Levels Simplified -->
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Good -->
+          <div class="bg-green-100 border border-green-300 p-6 rounded-lg">
+            <h3 class="text-xl font-semibold text-green-800">0 - 50: Good</h3>
+            <p class="mt-2 text-green-700">
+              Air quality is excellent, and air pollution poses little to no
+              risk.
+            </p>
+          </div>
+          <!-- Moderate -->
+          <div class="bg-yellow-100 border border-yellow-300 p-6 rounded-lg">
+            <h3 class="text-xl font-semibold text-yellow-800">
+              51 - 100: Moderate
+            </h3>
+            <p class="mt-2 text-yellow-700">
+              Air quality is acceptable. However, some people may be unusually
+              sensitive to pollution.
+            </p>
+          </div>
+          <!-- Unhealthy+ -->
+          <div class="bg-orange-100 border border-orange-300 p-6 rounded-lg">
+            <h3 class="text-xl font-semibold text-orange-800">
+              101+: Unhealthy
+            </h3>
+            <p class="mt-2 text-orange-700">
+              Everyone may begin to experience health effects. Sensitive groups
+              may experience more serious effects.
+            </p>
+          </div>
+        </div>
+        <div class="text-center mt-8">
+          <p class="text-gray-600">
+            Our tracker provides the detailed, real-time value for your specific
+            location.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- "Why It Matters" Section -->
+    <section class="py-16 sm:py-24 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 class="text-3xl font-bold text-gray-900">
+              Why Air Quality Matters
+            </h2>
+            <p class="mt-4 text-lg text-gray-600">
+              Air pollution isn't just "smog." It's made of tiny, invisible
+              particles and gases that can cause serious health problems.
+            </p>
+            <ul class="mt-6 space-y-4 list-disc list-inside text-gray-600">
+              <li>
+                <strong>Short-term effects</strong> can include irritation to
+                the eyes, nose, and throat.
+              </li>
+              <li>
+                <strong>Long-term exposure</strong> can lead to respiratory
+                infections, heart disease, and lung cancer.
+              </li>
+              <li>
+                <strong>Sensitive groups</strong> like children, the elderly,
+                and people with existing health conditions are most at-risk.
+              </li>
+            </ul>
+            <p class="mt-6 text-lg text-gray-600">
+              Knowing the daily AQI helps you make informed decisions to protect
+              your health, like planning outdoor activities when the air is
+              cleaner.
+            </p>
+          </div>
+
+          <!-- Illustrative Image -->
+          <div
+            class="flex items-center justify-center bg-white p-8 rounded-lg shadow-md"
+          >
+            <img
+              src="https://placehold.co/500x300/e0e7ff/6366f1?text=Air+Pollution+Impacts&font=inter"
+              alt="Illustration of city skyline with and without smog"
+              class="rounded-lg"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-gray-400">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 text-center">
+      <p>&copy; 2025 AeroSense CSP Project. All rights reserved.</p>
+      <p class="mt-2 text-sm">
+        Data powered by the
+        <a
+          href="https://aqicn.org/api/"
+          target="_blank"
+          class="text-indigo-400 hover:underline"
+          >World Air Quality Index Project</a
+        >.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
